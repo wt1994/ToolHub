@@ -1,5 +1,9 @@
 # 我把 12 个开发工具塞进了一个 Windows 软件：聊聊本地优先的工作台 ToolHub
 
+ToolHub 是开源的，代码在 GitHub：wt1994/ToolHub（v1.0.1），对接口测试场景感兴趣的同学可以直接拉下来试试。
+发布页：https://github .com/wt1994/ToolHub/releases/tag/v1.0.1
+直接下载：https://github.com/wt1994/ToolHub/releases/download/v1.0.1/ToolHub-Setup-1.0.1.
+
 > 一个窗口，装下笔记、数据库、调用链分析、API 调试、SSH、流程编排和内网传文件。
 
 先说明一下背景：我不是做效率软件的，只是自己每天要在十几个窗口之间来回切——笔记一个软件、连数据库一个、调接口一个、连服务器一个、画图一个。最难受的是工作记录散在各处，有些还在云端，想搬走的时候发现格式带不出来。
